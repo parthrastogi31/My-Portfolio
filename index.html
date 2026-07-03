@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Parth Rastogi — Developer & Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo">PR<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Hire me</a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" class="menu-link">About</a>
+  <a href="#skills" class="menu-link">Skills</a>
+  <a href="#projects" class="menu-link">Projects</a>
+  <a href="#contact" class="menu-link">Contact</a>
+</div>
+
+<!-- ── HERO ── -->
+<section id="home">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Available for work</span>
+    <h1>Hi, I'm <em>Parth Rastogi</em></h1>
+    <div class="typewriter-wrap">
+      I build <span id="typewriter"></span><span class="cursor"></span>
+    </div>
+    <div class="hero-actions">
+      <a href="#projects" class="btn-primary">See My Work</a>
+      <a href="#contact" class="btn-ghost">Let's Talk</a>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="scroll-dot"></div>
+    Scroll
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-avatar-wrap">
+      <div class="about-avatar">
+        <span class="initials">PR</span>
+      </div>
+    </div>
+    <div class="about-text">
+      <div class="section-label">About Me</div>
+      <h2>Crafting digital experiences that matter</h2>
+      <div class="divider"></div>
+      <p>I'm a full-stack developer and UX-minded designer based in San Francisco. I love turning complex problems into elegant, intuitive interfaces that delight users.</p>
+      <p>With 2+ years of experience across startups and agencies, I've shipped products used by millions — from SaaS dashboards to consumer apps and everything in between.</p>
+      <p>When I'm not coding, you'll find me hiking, sketching UI concepts, or deep-diving into design systems.</p>
+      <div class="about-stats">
+        <div class="stat">
+          <div class="stat-num">2+</div>
+          <div class="stat-label">Years exp.</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">10+</div>
+          <div class="stat-label">Projects</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">12</div>
+          <div class="stat-label">Clients</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SKILLS ── -->
+<section id="skills">
+  <div class="section-label">What I do</div>
+  <h2>Skills & Technologies</h2>
+  <div class="divider"></div>
+  <div class="skills-grid">
+
+    <div class="skill-card">
+      <span class="skill-card-icon">⚡</span>
+      <h3>Frontend Development</h3>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar-label"><span>React / Next.js</span><span>95%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:0.95"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar-label"><span>TypeScript</span><span>90%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:0.90"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar-label"><span>CSS / Tailwind</span><span>92%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:0.92"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <span class="skill-card-icon">🛠</span>
+      <h3>Backend & APIs</h3>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar-label"><span>Node.js / Express</span><span>88%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:0.88"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar-label"><span>Python / FastAPI</span><span>80%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:0.80"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar-label"><span>PostgreSQL</span><span>85%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:0.85"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <span class="skill-card-icon">🎨</span>
+      <h3>Design & UX</h3>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar-label"><span>Figma</span><span>93%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:0.93"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar-label"><span>Design Systems</span><span>87%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:0.87"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar-label"><span>User Research</span><span>78%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:0.78"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <span class="skill-card-icon">☁️</span>
+      <h3>DevOps & Cloud</h3>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar-label"><span>AWS / Vercel</span><span>82%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:0.82"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar-label"><span>Docker / CI-CD</span><span>79%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:0.79"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar-label"><span>Git / GitHub</span><span>96%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:0.96"></div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── PROJECTS ── -->
+<section id="projects">
+  <div class="section-label">My Work</div>
+  <h2>Featured Projects</h2>
+  <div class="divider"></div>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="project-thumb" style="background: linear-gradient(135deg,#0d2137,#1a4060);">🧠</div>
+      <div class="project-body">
+        <div class="project-tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+        </div>
+        <h3>Byte Quiz</h3>
+        <p>ByteQuiz is a responsive web-based quiz application developed using HTML, CSS, and JavaScript. It offers multiple-choice questions, real-time scoring, progress tracking, and an intuitive interface to provide an enjoyable and educational learning experience.</p>
+        <div class="project-links">
+          <a href="https://parthrastogi31.github.io/Byte-Quiz/">
+            <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+            Live Demo
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-thumb" style="background: linear-gradient(135deg,#1a0d2e,#3d1a6e);">📊</div>
+      <div class="project-body">
+        <div class="project-tags">
+          <span class="tag">FastAPI</span><span class="tag">json</span><span class="tag">React</span>
+        </div>
+        <h3>Smart Meeting Assistant</h3>
+        <p>SmartMeeting Assistant is a productivity-focused browser extension built to simplify virtual meetings. It captures key discussion points, generates concise summaries, highlights action items, and helps users manage meeting notes efficiently.</p>
+        <div class="project-links">
+          <a href="https://parthrastogi31.github.io/SMART_MEETING_ASSISTANT_/">
+            <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+            Live Demo
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-thumb" style="background: linear-gradient(135deg,#0d2420,#0d4a3a);">▶️</div>
+      <div class="project-body">
+        <div class="project-tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+        </div>
+        <h3>Youtube Clone</h3>
+        <p>YouTube Clone is a fully responsive web application built using HTML, CSS, and JavaScript. It features a YouTube-inspired interface with a navigation bar, search functionality, video thumbnails, categories, and a mobile-friendly design for a seamless user experience.</p>
+        <div class="project-links">
+          <a href="https://parthrastogi31.github.io/Youtube-Clone/">
+            <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+            Live Demo
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="section-label">Get In Touch</div>
+  <h2>Let's build something great</h2>
+  <div class="divider"></div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Open to new opportunities</h3>
+      <p>Whether you have a project in mind, want to collaborate, or just want to say hi — my inbox is always open.</p>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📧</div>
+        <div><div style="font-size:0.72rem;color:var(--muted);margin-bottom:2px;">Email</div><a href="mailto:rastogiparth31@gmail.com">rastogiparth31@gmail.com</a></div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📍</div>
+        <div><div style="font-size:0.72rem;color:var(--muted);margin-bottom:2px;">Location</div>Moradabad , UP</div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">⏰</div>
+        <div><div style="font-size:0.72rem;color:var(--muted);margin-bottom:2px;">Response time</div>Within 24 hours</div>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/parthrastogi31" class="social-btn" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/parth-rastogi-328b98339" class="social-btn" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="John">
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Doe">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="john@company.com">
+      </div>
+      <div class="form-group">
+        <label>Subject</label>
+        <input type="text" placeholder="Project inquiry...">
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea placeholder="Tell me about your project..."></textarea>
+      </div>
+      <button type="submit" class="btn-submit" id="submitBtn">Send Message →</button>
+    </form>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <span>© 2026 PARTH RASTOGI. Built with ❤️ and lots of ☕</span>
+  <span>Designed & developed by <a href="#">PARTH RASTOGI</a></span>
+</footer>
+</body>
+</html>
